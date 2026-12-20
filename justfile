@@ -22,6 +22,11 @@ lint *args:
 typecheck:
   bun run tsc --noEmit -p tsconfig.json
 
+# Scan git history for secrets (pass --staged to scan staged changes only)
+[group('lint')]
+secrets *args:
+  gitleaks git --redact --no-banner "$@"
+
 # Run tests
 [group('test')]
 test *args:

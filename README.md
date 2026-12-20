@@ -5,6 +5,7 @@ A Raycast menu bar command to start/stop a Google Cloud SQL tunnel through IAP u
 ## ⚙️ Setup
 - Install `gcloud` and authenticate (IAP + Compute SSH permissions are required).
 - Install dependencies with `bun install` (or run `just deps`).
+- For development, install `just` and `gitleaks`; the pre-commit hook needs both.
 
 ## 🧭 Add to Raycast
 - Run `just dev` (`bunx ray develop`) to load the extension and enable hot reload.
@@ -33,3 +34,4 @@ Notes:
 - `just lint` to run ESLint.
 - `just test` to run Vitest.
 - `just typecheck` to run TypeScript checks.
+- `just secrets` to scan the git history for secrets.
